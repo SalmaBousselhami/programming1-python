@@ -1,5 +1,5 @@
 user_input = "42"
-age = user_input
+age = int (user_input)
 result = age + 8
 print(f"In 8 years you will be {result} years old.")
 

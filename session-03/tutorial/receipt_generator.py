@@ -15,7 +15,8 @@ print("CUSTOMER RECEIPT")
 print(divider)
 print("Item:", item_name) # Option 1: Using a comma to separate the string and variable (it will automatically add a space)
 print("Quantity: " + str(quantity)) # Option 2: Concatenating strings, but we need to convert (cast) quantity to a string first
-print(f"Subtotal: ${subtotal}") # Option 3: Using an f-string for cleaner formatting
+print(f"Subtotal: ${subtotal}") # Zwischensumme, Option 3: Using an f-string for cleaner formatting
 print(f"Tax: ${tax}")
 print(f"Total: ${grand_total}") 
 print(divider)
+

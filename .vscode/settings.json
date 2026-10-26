@@ -4,5 +4,12 @@
   "editor.inlineSuggest.enabled": false,
   "github.copilot.enable": {
     "*": false
-  }
+  },
+  "python-envs.pythonProjects": [
+    {
+      "path": "session-04/tutorial/mosquito.py",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
 }

@@ -8,10 +8,11 @@ waterhole_destroy_rate = 0.5
 new_waterholes_per_rain_event = 3
 rain_event_probability = 0.6
 
-history = []
+history = []  #nsjlo fiha daily 
 max_mosquitoes = number_of_mosquitoes
 max_waterholes = number_of_waterholes
 
+# Every day: destroy some waterholes, let mosquitoes breed, then kill some mosquitoes
 for day in range(1, 357):
     if random.random() < rain_event_probability:
         number_of_waterholes += new_waterholes_per_rain_event
@@ -29,7 +30,7 @@ for day in range(1, 357):
     )
 
     history.append((day, number_of_mosquitoes, number_of_waterholes))
-
+# Keep the highest mosquito and waterhole numbers reached so far, then print the current day's result
     if number_of_mosquitoes > max_mosquitoes:
         max_mosquitoes = number_of_mosquitoes
 
@@ -41,5 +42,5 @@ for day in range(1, 357):
         f"Waterholes: {number_of_waterholes}"
     )
 
-print(f"\nHighest mosquito count: {max_mosquitoes}")
+print(f"\nHighest mosquito count: {max_mosquitoes}") #\new line
 print(f"Highest number of waterholes: {max_waterholes}")
