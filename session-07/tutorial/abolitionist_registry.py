@@ -3,24 +3,21 @@ prompt = "Welcome to the Abolitionist Movement Registry.\n"
 prompt += "Please enter your full name: "
 
 #Task 1: Collect the supporter's name using the `input()` function and store it in a variable called `name`.
-name = None
+name = input(prompt)
 
-#TODO: YOUR CODE GOES HERE
+
 
 # Task 2: Collect the supporter's year of birth and store it in a variable called `birth_year` and convert it to an integer.
-birth_year = None
+birth_year = int(input("What is your year of birth? "))
 
-#TODO: YOUR CODE GOES HERE
 
 # Task 3: Collect the supporter's home county and store it in a variable called `county`.
-county = None
+county = input("What is your home county? ")
 
-#TODO: YOUR CODE GOES HERE
 
 # Task 4: Calculate age at the time of the Slave Trade Act (1807)
-age_in_1807 = None
+age_in_1807 = 1807 - birth_year
 
-#TODO: YOUR CODE GOES HERE
 
 # Print the membership card
 print("\n--- Abolitionist Movement Membership Card ---")

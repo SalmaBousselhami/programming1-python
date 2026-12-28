@@ -1,3 +1,5 @@
-message = input("Please enter your name: ") #Enter: "William Wilberforce"
+# message = input("Please enter your name: ") #Enter: "William Wilberforce"
 
-print(f"Welcome to the abolitionist registry, {message}!")
+# print(f"Welcome to the abolitionist registry, {message}!")
+
+help(str.format)
